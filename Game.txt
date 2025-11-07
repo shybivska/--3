@@ -1,0 +1,20 @@
+=== 1v1: Kupe [Assault] HP 120/120 DMG 18 VS Lili [Sniper] HP 90/90 DMG 22
+-- Раунд 1 --
+Lili б'є Kupe на 22 (98 HP)
+-- Раунд 2 --
+Kupe б'є Lili на 18 (72 HP)
+-- Раунд 3 --
+Lili б'є Kupe на 22 (76 HP)
+-- Раунд 4 --
+Kupe б'є Lili на 18 (54 HP)
+-- Раунд 5 --
+Lili б'є Kupe на 22 (54 HP)
+-- Раунд 6 --
+Kupe б'є Lili на 18 (36 HP)
+-- Раунд 7 --
+Lili б'є Kupe на 40 (14 HP)
+-- Раунд 8 --
+Kupe б'є Lili на 18 (18 HP)
+-- Раунд 9 --
+Lili б'є Kupe на 14 (0 HP)
+Переміг: Lili [Sniper]
